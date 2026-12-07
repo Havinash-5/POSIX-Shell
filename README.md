@@ -1,6 +1,4 @@
-# POSIX Shell — Assignment 2
-
-Roll number: 2025201024
+# POSIX Shell 
 
 ## Build and run
 
@@ -61,7 +59,7 @@ continued through an external `kill -CONT <pid>` command.
 ## Files
 
 ```text
-2025201024_Assignment2/
+POSIX_Shell/
 ├── include/      # All header files (.h)
 ├── src/          # All C++ implementation files (.cpp)
 ├── build/        # Generated object and dependency files (ignored by Git)
